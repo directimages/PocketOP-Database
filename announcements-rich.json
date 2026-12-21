@@ -1,5 +1,42 @@
 {
   "schema": "1.0",
-  "version": "1.4.0",
-  "announcements": []
+  "version": "1.5.0",
+  "announcementsPageURL": "https://pocketop.app/announcements",
+  "latestRelease": { "version": "1.4.0", "minimumIOS": "17.0" },
+  "announcements": [
+    {
+      "id": "2026-12-update-1-4-0",
+      "priority": "feature",
+      "type": "info",
+      "version": "1.4.0",
+      "title": "Smoother camera changes",
+      "headline": "Changing between iPhone cameras is smoother, and you can now see which camera you are using.",
+      "sections": [
+        {
+          "heading": "Improvements",
+          "bullets": [
+            "Smoother camera changes: your iPhone now moves between its cameras more smoothly.",
+            "Cluster Icon: on iPhone 13 and later with more than one rear camera, a small icon on the picture shows which iPhone camera is in use and where it sits on your phone. You can turn it off in Settings.",
+            "Zoom rocker: the speed now feels the same on every lens, with a light tap when you reach the widest framing.",
+            "Screenshots: a self-timer, plus capture sounds and haptics.",
+            "Scout lists: rebuilt, and lists now save as you work.",
+            "Broadcast lenses: reorganised and sorted by generation, 4K UHD first, then HD and SD.",
+            "Automatic calibration: on iPhones with more than one rear camera, PocketOP now calibrates itself continuously, using live lens data from your iPhone.",
+            "Settings: tap the (i) next to a setting to read what it does, and choose how your iPhone changes camera under In ZOOM.",
+            "A new, clearer look for these What's New announcements.",
+            "What's New in Settings reopens the latest announcement at any time."
+          ]
+        },
+        {
+          "heading": "Bug fixes",
+          "bullets": [
+            "Fixed a camera error that could appear on first start.",
+            "Fixed an error screen that could stay on top of a working camera.",
+            "Fixed duplicate scout lists after restarting the app."
+          ]
+        }
+      ],
+      "expires": null
+    }
+  ]
 }
