@@ -1,6 +1,6 @@
 {
-  "version": "1.30.1",
-  "updatedAt": "2026-11-17",
+  "version": "1.31.0",
+  "updatedAt": "2026-12-29",
   "cameras": [
     {
       "id": "aida-ptz-ndi-x12",
@@ -8442,7 +8442,129 @@
         "https://www.obsbot.com/explore/obsbot-tail-air/visca-over-ip",
         "https://www.obsbot.com/news/obsbot-tail-2-powered-by-ndi"
       ],
+      "fieldNotes": {
+        "streamingProtocols": "NDI|HX3 comes with the NDI Edition. Other units needed a separate license key, sold until the end of 2026."
+      }
+    },
+    {
+      "id": "obsbot-tail-2-adv",
+      "manufacturerUrl": "https://www.obsbot.com",
+      "controlProtocols": [
+        "VISCA IP",
+        "VISCA RS-232",
+        "Pelco-D",
+        "Pelco-P",
+        "OSC"
+      ],
+      "videoOutputs": [
+        "3G-SDI",
+        "HDMI",
+        "USB-C"
+      ],
+      "poeClass": "PoE+",
+      "presetCount": null,
+      "panRangeDeg": 320,
+      "tiltRangeDeg": 149,
+      "maxPanSpeedDegS": 120,
+      "maxTiltSpeedDegS": 120,
+      "hasIR": false,
+      "whiteBalanceModes": null,
+      "minLux": null,
+      "weightG": 1050,
+      "widthMm": 97.8,
+      "heightMm": 155.5,
+      "depthMm": 103,
+      "mountThreads": null,
+      "hasCeilingMount": true,
+      "hasWallMount": true,
+      "sources": [
+        "https://www.obsbot.com/obsbot-tail-2-advanced-ptzr-4k-live-production-camera/specs",
+        "https://www.obsbot.com/obsbot-tail-2-advanced-ptzr-4k-live-production-camera",
+        "https://www.obsbot.com/obsbot-tail-2-advanced-ptzr-4k-live-production-camera/faq",
+        "https://www.obsbot.com/news/tail-2-adv-launch"
+      ],
       "fieldNotes": {}
+    },
+    {
+      "id": "obsbot-tail-air",
+      "manufacturerUrl": "https://www.obsbot.com",
+      "controlProtocols": [
+        "VISCA IP",
+        "OSC"
+      ],
+      "videoOutputs": [
+        "HDMI",
+        "USB-C"
+      ],
+      "poeClass": "none",
+      "presetCount": null,
+      "panRangeDeg": 300,
+      "tiltRangeDeg": 97,
+      "maxPanSpeedDegS": 120,
+      "maxTiltSpeedDegS": 120,
+      "hasIR": false,
+      "whiteBalanceModes": null,
+      "minLux": null,
+      "weightG": 344.5,
+      "widthMm": 69.65,
+      "heightMm": 132.5,
+      "depthMm": 73.25,
+      "mountThreads": null,
+      "hasCeilingMount": null,
+      "hasWallMount": null,
+      "sources": [
+        "https://www.obsbot.com/obsbot-tail-air-streaming-camera/specs",
+        "https://www.obsbot.com/obsbot-tail-air-streaming-camera",
+        "https://www.obsbot.com/obsbot-tail-air-streaming-camera/faq",
+        "https://www.obsbot.com/explore/obsbot-tail-air",
+        "https://www.obsbot.com/explore/obsbot-tail-air/visca-over-ip",
+        "https://www.obsbot.com/news/obsbot-tail-air-streaming-camera-officially-released",
+        "https://www.obsbot.com/news/ndi-update"
+      ],
+      "fieldNotes": {
+        "streamingProtocols": "NDI|HX3 comes with the NDI Edition. Other units needed a separate license key, sold until the end of 2026.",
+        "poeClass": "PoE and wired Ethernet via an optional USB-C to Ethernet adapter (sold separately).",
+        "videoOutputs": "HDMI on a Micro HDMI connector."
+      }
+    },
+    {
+      "id": "obsbot-tail-air-2",
+      "manufacturerUrl": "https://www.obsbot.com",
+      "controlProtocols": [
+        "VISCA IP",
+        "OSC"
+      ],
+      "videoOutputs": [
+        "HDMI",
+        "USB-C"
+      ],
+      "poeClass": "none",
+      "presetCount": 3,
+      "panRangeDeg": 300,
+      "tiltRangeDeg": 143,
+      "maxPanSpeedDegS": 120,
+      "maxTiltSpeedDegS": 120,
+      "hasIR": false,
+      "whiteBalanceModes": null,
+      "minLux": null,
+      "weightG": 438.3,
+      "widthMm": 70.73,
+      "heightMm": 127.5,
+      "depthMm": 70.65,
+      "mountThreads": null,
+      "hasCeilingMount": null,
+      "hasWallMount": null,
+      "sources": [
+        "https://www.obsbot.com/obsbot-tail-air-2-streaming-camera/specs",
+        "https://www.obsbot.com/obsbot-tail-air-2-streaming-camera",
+        "https://www.obsbot.com/obsbot-tail-air-2-streaming-camera/faq",
+        "https://www.obsbot.com/news/tail-air-2-launch"
+      ],
+      "fieldNotes": {
+        "streamingProtocols": "NDI|HX3 comes with the NDI Edition. The Standard Edition has no NDI.",
+        "poeClass": "PoE+ and wired Ethernet via an optional USB-C to Ethernet adapter (sold separately).",
+        "videoOutputs": "HDMI on a Micro HDMI connector."
+      }
     },
     {
       "id": "panasonic-aw-he130",
