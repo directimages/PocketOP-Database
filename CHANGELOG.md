@@ -2,6 +2,28 @@
 
 Most recent changes at the top. One line per file changed per commit.
 
+## ptz_cameras.json
+### v1.20.0 - 2026-12-29
+
+- 3 new OBSBOT PTZ core entries: Tail 2 ADV, Tail Air 2 and Tail Air (ids obsbot-tail-2-adv, obsbot-tail-air-2, obsbot-tail-air) in source/ptz-cameras/ptz_cameras_obsbot.json. Tail Air 2 and Tail Air are the first PTZ entries without optical zoom (opticalZoom 1, wide and tele values equal). Values as supplied in the staging file. addedDate 2026-12-29
+- PTZ core count 287 -> 290
+- Released as new db tag (db-v53)
+
+## ptz_details.json
+### v1.31.0 - 2026-12-29
+
+- Sidecars for the 3 new OBSBOT core entries above, born-complete, in source/ptz-details/ptz_details_obsbot.json. New controlProtocols value: OSC, approved by the project owner. Values the manufacturer does not publish are null
+- obsbot-tail-2: added fieldNotes.streamingProtocols (NDI|HX3 comes with the NDI Edition). No other field of that entry changed
+- Entry count 287 -> 290, matches ptz_cameras.json id-set exactly
+- Released as new db tag (db-v53)
+
+## ptz-details.json
+### v1.31.0 - 2026-12-29
+
+- Legacy hyphen alias of ptz_details.json (shared meta), carrying the same 3 new OBSBOT sidecars (legacy field set) and the same note
+- Entry count 287 -> 290
+- Released as new db tag (db-v53)
+
 ## lenses.json
 ### v1.42.0 - 2026-11-17
 

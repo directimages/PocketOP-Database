@@ -16,6 +16,57 @@
       "isCustom": false,
       "notes": "1/1.5-inch CMOS (50MP still), 5x optical zoom (actual focal 4.6-23mm, OBSBOT-published), 4K60. PTZR gimbal: pan +/-160 controllable, tilt -60 to +32, plus 90-degree lens roll. Battery-powered (5000mAh) plus PoE+. HFOV 81-18 published by OBSBOT. sensorWidthMM 7.86 is the effective active-area width consistent with the official 4.6mm wide focal and 81-degree HFOV (OBSBOT publishes the 1/1.5-inch type but no mm). New brand in the DB. Current.",
       "addedDate": "2026-08-11"
+    },
+    {
+      "id": "obsbot-tail-2-adv",
+      "brand": "obsbot",
+      "model": "Tail 2 ADV",
+      "sensorLabel": "1/2 inch",
+      "sensorWidthMM": 5.52,
+      "sensorHeightMM": 4.07,
+      "minFocalLengthMM": 5.3,
+      "maxFocalLengthMM": 110.0,
+      "hFOVWide": 55.0,
+      "hFOVTele": 2.7,
+      "opticalZoom": 21,
+      "isFree": false,
+      "isCustom": false,
+      "notes": "1/2-inch CMOS, 21x optical zoom. Focal range 5.3-110 mm and HFOV 55 to 2.7 deg published by OBSBOT (spec page). OBSBOT publishes the sensor type but no dimensions in mm: sensorWidthMM 5.52 and sensorHeightMM 4.07 are the effective active area (calc) from the published 5.3 mm wide focal length with the published 55 deg horizontal and 42 deg vertical field of view. Hybrid zoom up to 40x is not counted. Announced November 2026.",
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "obsbot-tail-air-2",
+      "brand": "obsbot",
+      "model": "Tail Air 2",
+      "sensorLabel": "1 inch",
+      "sensorWidthMM": 12.78,
+      "sensorHeightMM": 9.58,
+      "minFocalLengthMM": 8.7,
+      "maxFocalLengthMM": 8.7,
+      "hFOVWide": 72.6,
+      "hFOVTele": 72.6,
+      "opticalZoom": 1,
+      "isFree": false,
+      "isCustom": false,
+      "notes": "1-inch CMOS, fixed lens, no optical zoom (4x digital zoom is not counted). Focal length 8.7 mm and HFOV 72.6 deg published by OBSBOT (spec page). OBSBOT publishes the sensor type but no dimensions in mm: sensorWidthMM 12.78 and sensorHeightMM 9.58 are the effective active area (calc) from the published focal length with the published 72.6 deg horizontal and 85.1 deg diagonal field of view. Sold as Standard Edition and NDI Edition with the same optics. Announced November 2026.",
+      "addedDate": "2026-12-29"
+    },
+    {
+      "id": "obsbot-tail-air",
+      "brand": "obsbot",
+      "model": "Tail Air",
+      "sensorLabel": "1/1.8 inch",
+      "sensorWidthMM": 7.71,
+      "sensorHeightMM": 4.35,
+      "minFocalLengthMM": 4.93,
+      "maxFocalLengthMM": 4.93,
+      "hFOVWide": 77.3,
+      "hFOVTele": 77.3,
+      "opticalZoom": 1,
+      "isFree": false,
+      "isCustom": false,
+      "notes": "1/1.8-inch CMOS, fixed lens, no optical zoom (4x digital zoom is not counted). HFOV 77.3 deg published by OBSBOT (spec page). sensorWidthMM 7.71 and sensorHeightMM 4.35 follow from the published 2.0 um pixel size and 3856 x 2176 effective pixels (calc). OBSBOT publishes only the 23 mm equivalent focal length: 4.93 mm is back-calculated from it (calc). Current.",
+      "addedDate": "2026-12-29"
     }
   ]
 }
